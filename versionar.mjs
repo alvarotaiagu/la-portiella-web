@@ -22,12 +22,17 @@ let tocados = 0;
 for (const html of fs.readdirSync(RAIZ).filter((f) => f.endsWith('.html') && !f.endsWith('.src.html'))) {
   const p = path.join(RAIZ, html);
   const antes = fs.readFileSync(p, 'utf8');
-  const despues = antes.replace(
-    /(\b(?:href|src)=")((?:css|js)\/[A-Za-z0-9._\/-]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(")/g,
+  let despues = antes.replace(
+    /(\b(?:href|src)="(?:\/la-portiella-web\/)?)((?:css|js)\/[A-Za-z0-9._\/-]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(")/g,
     (todo, pre, rel, post) => {
       const h = huella(rel);
       return h ? pre + rel + '?v=' + h + post : todo;
     });
+  /* El 404 de Pages se sirve en cualquier ruta (/la-portiella-web/a/b): sus enlaces van absolutos bajo el prefijo.
+     Sin <base>, que rompería los url(#…) de los filtros SVG de la portilla en Firefox. */
+  if (html === '404.html') despues = despues
+    .replace(/(\b(?:href|src)=")(?=(?:css|js|marca|img|fuentes)\/)/g, '$1/la-portiella-web/')
+    .replace(/(\bhref=")\.\/(?=["#])/g, '$1/la-portiella-web/');
   if (despues !== antes) {
     fs.writeFileSync(p, despues);
     tocados++;

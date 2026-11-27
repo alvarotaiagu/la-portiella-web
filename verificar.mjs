@@ -25,7 +25,7 @@ const TIPOS = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=
   '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 const VACIOS = new Set(['/js/lugar.js', '/css/lugar.css']);
 const servidor = http.createServer((req, res) => {
-  let p = decodeURIComponent(req.url.split('?')[0]);
+  let p = decodeURIComponent(req.url.split('?')[0]).replace(/^\/la-portiella-web(?=\/)/, '');
   if (p === '/') p = '/index.html';
   if (VACIOS.has(p) || p.startsWith('/vendor/') || p.startsWith('/js/lugar/')) { res.writeHead(200, { 'Content-Type': TIPOS[path.extname(p)] || 'text/plain' }); res.end(''); return; }
   const f = path.join(RAIZ, p);
