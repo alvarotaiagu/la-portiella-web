@@ -1,0 +1,67 @@
+<!-- ============ pie: el objeto se completa (PLIEGO §5 bis). La portada abrió la portiella; el pie la cierra y le pone la
+     tranca, como se deja al irse. Mismo dibujo que la portada, en su estado terminado ============ -->
+<footer class="pie noche" id="pie">
+  <div class="env pie__arriba">
+    <div class="escena escena--pie" data-modulo="cierre" aria-hidden="true">
+<!--escena-pie-->
+    </div>
+    <div class="pie__adios">
+      <p class="pie__frase">La portiella, cerrada y con la tranca puesta, como se deja al irse.</p>
+      <p><a class="btn btn--marca" href="#reservar">Reservar</a></p>
+    </div>
+  </div>
+  <div class="env">
+    <div class="pie__cols">
+      <div>
+        <h2 class="pie__h">Dónde</h2>
+        <p><!--pie-donde--></p>
+        <p><a href="#contacto">Cómo llegar</a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Reservas</h2>
+        <p><!--pie-contacto--></p>
+      </div>
+      <div>
+        <h2 class="pie__h">La casa</h2>
+        <p><a href="#apartamentos">Los tres apartamentos</a><br><a href="#incluido">Lo que va incluido</a><br><a href="#lugar">Hasta Brañagallones</a><br><a href="#rutas">Rutas desde la portiella</a></p>
+      </div>
+      <div class="pie__registro">
+        <img class="pie__logo" src="marca/logo-blanco.png" width="120" height="94" alt="Logotipo de los Apartamentos La Portiella, Caso">
+        <p><!--pie-registro--></p>
+      </div>
+    </div>
+<!--creditos-->
+    <div class="pie__legal">
+      <nav aria-label="Legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="accesibilidad.html">Accesibilidad</a><button type="button" id="abrir-cookies">Preferencias de cookies</button></nav>
+      <p><!--pie-titular--></p>
+    </div>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Sin cookies de análisis ni de publicidad: solo se guarda que has visto este aviso. El mapa es de Google y solo se carga si lo pides. <a href="cookies.html">Más información</a></p>
+  <div class="cookies__acc">
+    <button class="btn btn--marca" type="button" id="ck-si">Entendido</button>
+    <button class="btn btn--linea" type="button" id="ck-no">Solo lo necesario</button>
+  </div>
+</div>
+
+<!-- el visor de fotos: se abre por el NOMBRE de la foto, no por su puesto (checklist 11). Nunca amplía una foto. -->
+<dialog class="visor" id="visor" aria-labelledby="visor-tit">
+  <div class="visor__in">
+    <p class="visor__tit" id="visor-tit"></p>
+    <figure class="visor__fig"><img id="visor-img" alt="" decoding="async"><figcaption id="visor-pie"></figcaption></figure>
+    <button class="visor__btn visor__ant" type="button" id="visor-ant" aria-label="Foto anterior"><svg class="ico" width="24" height="24" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-flecha" width="24" height="24"/></svg></button>
+    <button class="visor__btn visor__sig" type="button" id="visor-sig" aria-label="Foto siguiente"><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-flecha" width="24" height="24"/></svg></button>
+    <p class="visor__cuenta cifra" id="visor-cuenta" aria-live="polite"></p>
+    <button class="visor__cerrar" type="button" id="visor-cerrar"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="#i-cerrar" width="22" height="22"/></svg><span>Cerrar</span></button>
+  </div>
+</dialog>
+
+<!-- MANDO DE MAQUETA (no viaja al cliente): solo con ?revision -->
+<div class="mando" id="mando" role="group" aria-label="Dos versiones de la misma web" hidden>
+  <span class="mando__eti">Versión</span>
+  <button type="button" data-densidad="portilla" aria-pressed="true">Portilla</button>
+  <button type="button" data-densidad="sobria" aria-pressed="false">Sobria</button>
+</div>
+<!-- fin del MANDO DE MAQUETA -->

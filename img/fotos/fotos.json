@@ -1,0 +1,496 @@
+[
+ {
+  "nombre": "portada",
+  "origen": "portiella-1.jpeg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "La casa de La Portiella con la luz de la tarde: tres plantas, la de abajo de piedra y las de arriba pintadas de rojo, con sus ventanas de madera y el tejado de teja, bajo el cielo azul",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "portada-invierno",
+  "origen": "El-Sucu-3.jpeg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "La casa en invierno: el tejado, las chimeneas, la terraza de arriba y el monte, todo con nieve",
+  "ancho": 1440,
+  "alto": 1080,
+  "anchos": [
+   800,
+   1440
+  ]
+ },
+ {
+  "nombre": "casa-terraza",
+  "origen": "Portiella-7.jpeg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "La casa por delante: la planta baja de piedra con su puerta y su ventana de madera, la fachada roja encima y la terraza con barandilla de palos, con el monte a la derecha",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "casa-frente",
+  "origen": "cascayu-6.jpeg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "La fachada entera, de frente: zócalo y planta baja de piedra, dos plantas rojas con ventanas de madera y esquinas de sillar",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "casa-monte",
+  "origen": "El-Sucu-21.jpeg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "La planta de arriba con su terraza y, detrás, el monte verde con la peña",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "casa-vistas",
+  "origen": "Portiella-4.jpeg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "Lo que se ve desde la terraza: los tejados de Bueres, el valle y las montañas de Redes",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "casa-losa",
+  "origen": "sucu-16.jpeg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "La terraza de losa de piedra de la planta baja, con la mesa de mosaico y la barandilla de madera",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "cascayu-salon-1",
+  "origen": "cascayu-1.jpeg",
+  "apto": "cascayu",
+  "estancia": "salon",
+  "alt": "Salón-cocina de El Cascayu: sofá azul, pared de piedra con la tele, vigas de madera y la cocina al fondo junto a la pared morada",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "cascayu-salon-2",
+  "origen": "cascayu-2.jpeg",
+  "apto": "cascayu",
+  "estancia": "salon",
+  "alt": "El salón de El Cascayu hacia la puerta, con la chimenea, el sofá y la ventana de madera",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "cascayu-salon-3",
+  "origen": "cascayu-25.jpeg",
+  "apto": "cascayu",
+  "estancia": "salon",
+  "alt": "La mesa de comer de El Cascayu junto al sofá, bajo las vigas",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "cascayu-cocina-1",
+  "origen": "cascayu-9.jpeg",
+  "apto": "cascayu",
+  "estancia": "cocina",
+  "alt": "La cocina de El Cascayu: encimera de granito, fregadero y la pared de piedra iluminada",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "cascayu-cocina-2",
+  "origen": "cascayu-21.jpeg",
+  "apto": "cascayu",
+  "estancia": "cocina",
+  "alt": "La cocina de El Cascayu a lo largo, con los muebles de madera",
+  "ancho": 1200,
+  "alto": 1600,
+  "anchos": [
+   800,
+   1200
+  ]
+ },
+ {
+  "nombre": "cascayu-dormitorio-1",
+  "origen": "cascayu-13.jpeg",
+  "apto": "cascayu",
+  "estancia": "dormitorio",
+  "alt": "El dormitorio de El Cascayu: dos camas con cojines rojos y cabecero de madera",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "cascayu-dormitorio-2",
+  "origen": "cascayu-15.jpeg",
+  "apto": "cascayu",
+  "estancia": "dormitorio",
+  "alt": "El dormitorio de El Cascayu con la ventana de madera y la butaca",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "cascayu-bano",
+  "origen": "cascayu-11.jpeg",
+  "apto": "cascayu",
+  "estancia": "bano",
+  "alt": "El baño de El Cascayu, de azulejo azul y blanco, con ducha",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "cascayu-terraza",
+  "origen": "cascayu-17.jpeg",
+  "apto": "cascayu",
+  "estancia": "terraza",
+  "alt": "La terraza de losa con mesa y sillas de hierro, el muro de piedra y el monte detrás",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-salon-1",
+  "origen": "sucu-19.jpeg",
+  "apto": "sucu",
+  "estancia": "salon",
+  "alt": "Salón de El Sucu: pared amarilla, sofá verde, la chimenea negra en la esquina y vigas de madera",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-salon-2",
+  "origen": "sucu-20.jpeg",
+  "apto": "sucu",
+  "estancia": "salon",
+  "alt": "El salón de El Sucu con las ventanas de madera y la mesa de comer",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-salon-3",
+  "origen": "sucu-2.jpeg",
+  "apto": "sucu",
+  "estancia": "salon",
+  "alt": "El salón de El Sucu desde la ventana, con la chimenea y la tele",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-cocina-1",
+  "origen": "sucu-4.jpeg",
+  "apto": "sucu",
+  "estancia": "cocina",
+  "alt": "La cocina de El Sucu, con pared naranja y barra de ladrillo, abierta al salón",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-cocina-2",
+  "origen": "sucu-21.jpeg",
+  "apto": "sucu",
+  "estancia": "cocina",
+  "alt": "La cocina de El Sucu a lo largo, hasta la puerta",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-dormitorio-1",
+  "origen": "sucu-9.jpeg",
+  "apto": "sucu",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio de El Sucu de pared azul, con dos camas y la ventana de madera",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-dormitorio-2",
+  "origen": "sucu-25.jpeg",
+  "apto": "sucu",
+  "estancia": "dormitorio",
+  "alt": "El dormitorio azul de El Sucu con el armario de madera",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-dormitorio-3",
+  "origen": "sucu-22.jpeg",
+  "apto": "sucu",
+  "estancia": "dormitorio",
+  "alt": "Otro dormitorio de El Sucu, con colcha de retales y contraventanas de madera",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-bano-1",
+  "origen": "sucu-11.jpeg",
+  "apto": "sucu",
+  "estancia": "bano",
+  "alt": "Uno de los dos baños de El Sucu, con ducha y piedra vista",
+  "ancho": 1600,
+  "alto": 1510,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "sucu-bano-2",
+  "origen": "sucu-1.jpeg",
+  "apto": "sucu",
+  "estancia": "bano",
+  "alt": "El otro baño de El Sucu, con pared amarilla y ducha",
+  "ancho": 1200,
+  "alto": 1600,
+  "anchos": [
+   800,
+   1200
+  ]
+ },
+ {
+  "nombre": "riestra-salon-1",
+  "origen": "El-Sucu-8.jpeg",
+  "apto": "riestra",
+  "estancia": "salon",
+  "alt": "Salón-cocina de La Riestra bajo las vigas: paredes naranja y fucsia, sofá rojo y la cocina al fondo",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-salon-2",
+  "origen": "El-Sucu-18.jpeg",
+  "apto": "riestra",
+  "estancia": "salon",
+  "alt": "El salón de La Riestra con el pilar de ladrillo y la chimenea negra",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-salon-3",
+  "origen": "El-Sucu-12.jpeg",
+  "apto": "riestra",
+  "estancia": "salon",
+  "alt": "La Riestra: el salón, el pilar de ladrillo y la barra de la cocina",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-altillo-1",
+  "origen": "El-Sucu-9.jpeg",
+  "apto": "riestra",
+  "estancia": "altillo",
+  "alt": "El altillo de madera de La Riestra, con su barandilla, bajo el tejado",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-altillo-2",
+  "origen": "El-Sucu-23.jpeg",
+  "apto": "riestra",
+  "estancia": "altillo",
+  "alt": "El altillo de La Riestra visto desde abajo",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-dormitorio-1",
+  "origen": "El-Sucu-14.jpeg",
+  "apto": "riestra",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio de La Riestra de pared verde, con cortinas fucsia y dos butacas",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-dormitorio-2",
+  "origen": "El-Sucu-11.jpeg",
+  "apto": "riestra",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio de La Riestra de pared fucsia, con cama de matrimonio",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-dormitorio-3",
+  "origen": "El-Sucu-20.jpeg",
+  "apto": "riestra",
+  "estancia": "dormitorio",
+  "alt": "El dormitorio naranja de La Riestra, con dos apliques",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-dormitorio-4",
+  "origen": "El-Sucu-25.jpeg",
+  "apto": "riestra",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio de La Riestra con pared de piedra y colcha de retales",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-bano",
+  "origen": "El-Sucu-17.jpeg",
+  "apto": "riestra",
+  "estancia": "bano",
+  "alt": "El baño de La Riestra, con ducha y azulejo rojo",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-terraza-1",
+  "origen": "El-Sucu-30.jpeg",
+  "apto": "riestra",
+  "estancia": "terraza",
+  "alt": "La terraza de arriba: mesa de mosaico, barandilla de hierro y el valle con las montañas",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ },
+ {
+  "nombre": "riestra-terraza-2",
+  "origen": "El-Sucu-29.jpeg",
+  "apto": "riestra",
+  "estancia": "terraza",
+  "alt": "La terraza de arriba junto a la fachada roja, mirando al valle",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   800,
+   1600
+  ]
+ }
+]

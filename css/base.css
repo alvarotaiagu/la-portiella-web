@@ -1,0 +1,93 @@
+/* La Portiella · tokens y base. Variables comunes del contrato con Lugar 3D: --fondo, --superficie, --texto,
+   --texto-suave, --marca, --acento, --linea, --letra-titular, --letra-texto, --letra-cifras. #lugar (y el pie) son
+   secciones OSCURAS: aquí se redefinen dentro de «#lugar, .noche» las de texto y fondo, y Lugar lee esas.
+   Contraste comprobado con scripts/paleta.mjs (WCAG y APCA). Ningún texto se apaga con opacidad: con color. */
+:root {
+  /* piedra seca: el gris frío de sus muros y de la losa */
+  --fondo: #ECEDE9;
+  --fondo-2: #E1E3DD;
+  --superficie: #F7F7F4;
+  /* el monte: verde casi negro */
+  --texto: #17201A;
+  --texto-suave: #4A524C;
+  /* el rojo de su fachada, medido en sus fotos a buena luz (cascayu-6 #A24245, sucu-16 #B75259, Portiella-7 #B14B51) */
+  --marca: #A9454B;
+  --marca-fuerte: #8C3439;
+  --marca-texto: #973B41;
+  --sobre-marca: #FFFFFF;
+  --acento: var(--marca);
+  --acento-texto: #973B41;
+  --linea: #C3C7BF;
+  --linea-fuerte: #8C918A;
+  --foco: #973B41;
+  /* materiales: castaño de la portilla y las barandillas, piedra, monte */
+  --madera: #6E5A47;
+  --madera-clara: #9B8670;
+  --piedra: #8E918B;
+  --monte: #1E2B22;
+  --monte-2: #26362B;
+  --letra-titular: "Sofia Sans Extra Condensed", "Sofia XC reserva", "Arial Narrow", sans-serif;
+  --letra-texto: "Sofia Sans", "Sofia reserva", Arial, sans-serif;
+  --letra-cifras: "Sofia Sans Condensed", "Sofia XC reserva", Arial, sans-serif;
+  --cabecera: 64px;
+  --env: 1240px;
+  --lado: clamp(16px, 4vw, 48px);
+  --sec: clamp(72px, 10vw, 136px);
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  color-scheme: light;
+}
+#lugar, .noche {
+  --fondo: #131A15;
+  --fondo-2: #1A231C;
+  --superficie: #212B23;
+  --texto: #ECEFE9;
+  --texto-suave: #B3BCB4;
+  --marca-texto: #F0A1A4;
+  --acento-texto: #F0A1A4;
+  --linea: #35423A;
+  --linea-fuerte: #5D6B61;
+  --foco: #F0A1A4;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overflow-x: clip; scroll-padding-top: calc(var(--cabecera) + 8px); }
+body { margin: 0; background: var(--fondo); color: var(--texto); font-family: var(--letra-texto); font-size: 1.0625rem; line-height: 1.6; font-weight: 400; overflow-x: clip; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+img[style*="--nat"] { max-width: min(100%, var(--nat)); }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: var(--acento-texto); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button { font: inherit; color: inherit; }
+table { border-collapse: collapse; }
+[hidden] { display: none !important; }
+.vh { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.cifra { font-family: var(--letra-cifras); font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1; }
+.env { width: 100%; max-width: calc(var(--env) + 2 * var(--lado)); margin-inline: auto; padding-inline: var(--lado); }
+.pc { color: var(--texto-suave); font-style: italic; }
+.fino { font-size: .875rem; line-height: 1.5; color: var(--texto-suave); }
+
+/* titulares: Sofia Sans Extra Condensed, alta y estrecha como los palos */
+.sec-tit { font-family: var(--letra-titular); font-weight: 800; font-size: clamp(2.6rem, 5.6vw, 4.6rem); line-height: .92; letter-spacing: -.005em; text-wrap: balance; }
+.sec-sub { margin-top: .9rem; max-width: 60ch; color: var(--texto-suave); font-size: 1.125rem; }
+.sub-tit { font-family: var(--letra-titular); font-weight: 700; font-size: clamp(1.6rem, 2.6vw, 2.1rem); line-height: 1; }
+
+/* botones: rectos, como tablas cortadas a escuadra */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: .7rem 1.35rem; border: 2px solid transparent; border-radius: 0; font-family: var(--letra-texto); font-weight: 700; font-size: 1rem; line-height: 1.1; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease), transform .12s var(--ease); }
+.btn:active { transform: translateY(1px); }
+.btn--marca { background: var(--marca); color: var(--sobre-marca); }
+.btn--marca:hover { background: var(--marca-fuerte); }
+.btn--linea { background: transparent; color: var(--texto); border-color: var(--texto); }
+.btn--linea:hover { background: var(--texto); color: var(--fondo); }
+
+/* el foco tiene la forma del motivo: un marco recto con un travesaño debajo, como la portilla */
+:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; box-shadow: 0 0 0 3px var(--fondo), 0 11px 0 0 var(--foco); border-radius: 0; }
+.saltar { position: absolute; left: 12px; top: -100px; z-index: 100; background: var(--texto); color: var(--fondo); padding: .7rem 1rem; font-weight: 700; }
+.saltar:focus { top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}

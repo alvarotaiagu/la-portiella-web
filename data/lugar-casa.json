@@ -1,0 +1,45 @@
+{
+ "lat": 43.210242,
+ "lon": -5.350239,
+ "cota": 703,
+ "fuente": "Catastro (callejero «LG BUERES 60» y planta INSPIRE del edificio; centro de la planta) · cota del MDT05 del IGN (CC BY 4.0) · comprobado sobre la ortofoto PNOA",
+ "catastro": "000503900UN08F",
+ "nota": "«Bueres 60» en el Catastro es un edificio de Ocio y Hostelería de 2007 con tres plantas de 65 m² (195 m²): la casa (inaugurada en junio de 2007, tres apartamentos, uno por planta). En la ortofoto, tejado a cuatro aguas de teja oscura pegado por el sur a la casa vecina, como en sus fotos. El GPS de Turismo Asturias (43.2051085, -5.3342423) cae a 1,4 km, al sureste, en monte («Polígono 2 Parcela 450 MEYAR. CASO (ASTURIAS)»): mal. El de Escapada (43.20918, -5.35034) cae en el pueblo, a 118 m. «Bueres 11» (la dirección de Escapada) es otro edificio, residencial de 1880, a 70 m.",
+ "direccion": "Bueres 60, Caso (Asturias)",
+ "planta": {
+  "m2": 64.2,
+  "pisos": 3,
+  "anio": 2007
+ },
+ "ladera": {
+  "subeHacia": 88,
+  "pendiente": 0.34
+ },
+ "calles": {
+  "arriba": [
+   "way/1157232455",
+   "way/395031038",
+   "way/1157232454",
+   "way/1157232451"
+  ],
+  "abajo": [
+   "way/395031030",
+   "way/1157232456",
+   "way/395031017",
+   "way/1481581607"
+  ]
+ },
+ "gpsDescartados": {
+  "turismoAsturias": [
+   43.2051085,
+   -5.3342423,
+   1417
+  ],
+  "escapada": [
+   43.20918,
+   -5.35034,
+   118
+  ]
+ },
+ "fecha": "2026-11-27"
+}

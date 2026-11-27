@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Propuesta de web para los Apartamentos rurales La Portiella (Bueres, Caso, Parque Natural de Redes). No la han
+     encargado: maqueta local, sin publicar. Se edita este *.src.html; index.html lo genera construir.mjs. -->
+<title>La Portiella · Apartamentos rurales en Bueres, Parque Natural de Redes</title>
+<meta name="description" content="Tres apartamentos rurales de 3 llaves en una casa roja de Bueres (Caso, Asturias), dentro del Parque Natural de Redes: El Cascayu, El Sucu y La Riestra, para 4, 6 y 8 personas.">
+<meta property="og:title" content="La Portiella · Apartamentos rurales en Bueres">
+<meta property="og:description" content="Una casa roja en la ladera de Bueres, en el Parque Natural de Redes, con tres apartamentos, uno por planta.">
+<!--parte:partes/cabeza.html-->
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!--parte:partes/cabecera.html-->
+
+<main id="contenido">
+
+  <!-- 1. PORTADA «La portiella»: su nombre hecho objeto. Una portilla de palos de castaño colgada de un poste de piedra
+       seca y, entre los palos, la casa roja. Al bajar o al empujarla gira sobre su bisagra. Sin JS o con movimiento
+       reducido, abierta y quieta. El nombre y «Reservar» se leen desde el primer fotograma: no tapa nada. -->
+  <section class="portada" id="inicio" aria-labelledby="t-portada">
+    <div class="portada__in">
+      <div class="portada__texto">
+        <h1 class="portada__tit" id="t-portada">La Portiella</h1>
+        <p class="portada__sub">Apartamentos rurales · Bueres · Parque Natural de Redes</p>
+        <p class="portada__acc"><a class="btn btn--marca" href="#reservar">Reservar</a><button class="btn btn--linea portada__abrir" type="button" id="abrir-portiella" aria-controls="escena" hidden><span class="abrir__txt">Abrir la portiella</span></button></p>
+      </div>
+      <div class="escena" id="escena" data-modulo="portada" role="img" aria-label="La portilla de palos de castaño entre dos postes de piedra y, detrás, la casa roja de La Portiella">
+<!--escena-portada-->
+        <p class="escena__invierno" id="escena-invierno" hidden>Foto de invierno: así se queda la casa con nieve.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. LA CASA: la foto nítida y grande, sin ampliar -->
+  <section class="casa" id="casa" aria-labelledby="t-casa">
+<!--casa-->
+  </section>
+
+  <!-- 3. LOS TRES APARTAMENTOS: la casa en su ladera como índice -->
+  <section class="aptos" id="apartamentos" aria-labelledby="t-aptos">
+<!--apartamentos-->
+  </section>
+
+  <!-- 4. LO QUE VA INCLUIDO -->
+  <section class="incluido" id="incluido" aria-labelledby="t-incluido">
+<!--incluido-->
+  </section>
+
+  <!-- 5. HASTA BRAÑAGALLONES: el hueco del 3D (agente Lugar 3D). El respaldo es de la Web. -->
+  <section class="lugar" id="lugar" aria-labelledby="t-lugar">
+<!--lugar-texto-->
+    <div data-modulo="lugar">
+<!--lugar-respaldo-->
+    </div>
+<!--lugar-pie-->
+  </section>
+
+  <!-- 6. RUTAS DESDE LA PORTIELLA -->
+  <section class="rutas-sec" id="rutas" aria-labelledby="t-rutas">
+<!--rutas-->
+  </section>
+
+  <!-- 7. LO QUE DICEN -->
+  <section class="dicen" id="opiniones" aria-labelledby="t-dicen">
+<!--opiniones-->
+  </section>
+
+  <!-- 8. RESERVAR: el simulador marcado y su motor real -->
+  <section class="reservar" id="reservar" aria-labelledby="t-reservar">
+<!--reservar-->
+  </section>
+
+  <!-- 9. CÓMO LLEGAR Y CONTACTO -->
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+<!--contacto-->
+  </section>
+
+</main>
+
+<!--parte:partes/pie.html-->
+
+<!--parte:partes/iconos.html-->
+<!--sprite-portilla-->
+<!--datos-->
+<script src="js/ahora.js" defer></script>
+<script src="js/portada.js" defer></script>
+<script src="js/rutas.js" defer></script>
+<script src="js/reserva.js" defer></script>
+<script src="js/lugar.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

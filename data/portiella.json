@@ -1,0 +1,75 @@
+{
+ "_fuente": "ref/DATOS-PORTIELLA.md (2026-11-27). Lo que no está ahí va «por confirmar» y a PENDIENTES.md.",
+ "nombre": "La Portiella",
+ "nombreLargo": "Apartamentos rurales La Portiella",
+ "registro": "AR0543",
+ "llaves": 3,
+ "anio": 2007,
+ "titular": "[titular por confirmar]",
+ "anfitrion": "Antonio",
+ "lugar": { "pueblo": "Bueres", "concejo": "Caso", "provincia": "Asturias", "cp": "33990", "texto": "Bueres, Caso (Asturias)" },
+ "contacto": { "telefono": { "texto": "661 431 659", "tel": "+34661431659" }, "correo": "info@laportiella.com" },
+ "ebooking": "https://www.casasrurales.net/ebooking/mod_2.php?id=4609&k=618f5c2275b58215e2554932dfc6154a",
+ "fichaCasasrurales": "https://www.casasrurales.net/apartamentos-rurales/apartamentos-rurales-la-portiella--c4609",
+ "googleMaps": "https://maps.app.goo.gl/aBf7jLiPYX4sfbXm9",
+ "escapada": { "nota": "4,5", "url": "https://www.escapadarural.com/casa-rural/asturias/apartamentos-rurales-la-portiella/opiniones" },
+ "opiniones": [
+  { "texto": "La casa preciosa, llena de detalles. Antonio muy disponible en todo.", "autor": "Sabina", "fecha": "julio de 2020" },
+  { "texto": "El pueblo no puede ser más tranquilo y las vistas que tiene son espectaculares.", "autor": "Chema Pérez", "fecha": "septiembre de 2019" },
+  { "texto": "Antonio, el propietario, es un buen anfitrión, siempre al servicio del cliente.", "autor": "Agusti B.", "fecha": "agosto de 2019" }
+ ],
+ "temporada": {
+  "alta": "del 15 de julio al 15 de septiembre, Navidades, puentes y Semana Santa",
+  "minimoAlta": 5,
+  "minimoBajaSupuesto": 2,
+  "senal": 30,
+  "supuestos": {
+   "navidad": "del 23 de diciembre al 7 de enero",
+   "semanaSanta": "del Jueves Santo al Lunes de Pascua",
+   "puentes": "los puentes nacionales (1 de mayo, 12 de octubre, 1 de noviembre, 6 y 8 de diciembre) con el fin de semana que los une"
+  }
+ },
+ "apartamentos": [
+  {
+   "id": "cascayu", "nombre": "El Cascayu", "planta": "Planta baja", "piso": 0, "acceso": "Se llega en coche a la puerta", "m2": 56, "personas": 4, "dormitorios": 1, "banos": 1,
+   "camas": ["Dormitorio doble con terraza", "Sofá cama de 1,30 m en el salón"],
+   "nCamas": 2,
+   "destaca": "El dormitorio tiene su propia terraza",
+   "texto": "El de abajo, con la puerta a pie de carretera. Salón-cocina con chimenea, piedra vista y vigas de madera; un dormitorio doble que sale a su terraza; un baño.",
+   "precios": { "2": [75, 90], "4": [80, 95] },
+   "foto": "cascayu-salon-1"
+  },
+  {
+   "id": "sucu", "nombre": "El Sucu", "planta": "Planta del medio", "piso": 1, "acceso": "Por la escalera exterior", "m2": 56, "personas": 6, "dormitorios": 2, "banos": 2,
+   "camas": ["Dos dormitorios dobles con camas de 1,05 m", "Sofá cama de 1,30 m en el salón"],
+   "nCamas": 5,
+   "destaca": "Dos baños: uno dentro de un dormitorio",
+   "texto": "El del medio. Salón-cocina con chimenea y el sofá cama; dos dormitorios dobles; dos baños, uno dentro de un dormitorio; terraza con vistas al valle.",
+   "precios": { "2": [75, 95], "4": [80, 95], "6": [90, 105] },
+   "foto": "sucu-salon-1"
+  },
+  {
+   "id": "riestra", "nombre": "La Riestra", "planta": "Planta de arriba", "piso": 2, "acceso": "Se llega en coche a la puerta", "m2": 62, "personas": 8, "dormitorios": 2, "banos": 1,
+   "camas": ["Dos dormitorios dobles", "Altillo bajo la cubierta con dos camas de 90", "Sofá cama de 1,30 m en el salón"],
+   "nCamas": 5,
+   "destaca": "El altillo de madera bajo el tejado",
+   "texto": "El de arriba, con la puerta en la carretera de arriba. Salón-cocina con chimenea bajo las vigas; dos dormitorios dobles; un altillo de madera con dos camas de 90; un baño y la terraza más alta.",
+   "precios": { "2": [80, 95], "4": [90, 100], "6": [100, 110], "8": [110, 120] },
+   "foto": "riestra-salon-1"
+  }
+ ],
+ "plazasContradiccion": "Su web: 4, 6 y 8 (18). Turismo Asturias: 9 plazas. Escapada: 16 camas. casasrurales.net: 12 personas.",
+ "incluido": [
+  { "id": "recepcion", "icono": "llave", "nombre": "Recepción", "detalle": "Consigna para las maletas, información de rutas y de dónde comer." },
+  { "id": "limpieza", "icono": "limpieza", "nombre": "Limpieza", "detalle": "Limpieza total del apartamento." },
+  { "id": "lavanderia", "icono": "lavanderia", "nombre": "Lavandería", "detalle": "Cambian la ropa de cama y las toallas, y te lavan y planchan tu ropa." },
+  { "id": "aparcamiento", "icono": "coche", "nombre": "Aparcamiento", "detalle": "Privado. Se llega en coche al de abajo y al de arriba." },
+  { "id": "cocina", "icono": "cocina", "nombre": "Cocina completa", "detalle": "En cada salón, con su chimenea." },
+  { "id": "calefaccion", "icono": "calefaccion", "nombre": "Calefacción", "detalle": "Y televisión en cada apartamento." }
+ ],
+ "porConfirmar": [
+  { "id": "mascotas", "icono": "mascota", "nombre": "Mascotas", "detalle": "Escapada Rural dice que se admiten." },
+  { "id": "cuna", "icono": "cuna", "nombre": "Cuna", "detalle": "Escapada Rural dice que hay." }
+ ],
+ "redes": { "parque": 1996, "biosfera": 2001, "zepa": 2003, "rapaines": 2019, "rapainaSuWeb": 2002, "branagallones": 1215 }
+}

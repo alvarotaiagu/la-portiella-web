@@ -1,0 +1,21 @@
+{
+ "name": "La Portiella · Apartamentos rurales en Bueres",
+ "short_name": "La Portiella",
+ "lang": "es",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#ECEDE9",
+ "theme_color": "#A9454B",
+ "icons": [
+  {
+   "src": "marca/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "marca/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

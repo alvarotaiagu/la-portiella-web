@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Prueba del módulo lugar · La Portiella</title>
+<!-- Página de prueba del agente Lugar 3D (no es parte de la web). Solo el módulo, con variables de #lugar de
+     respaldo (las de verdad las pone Web en css/base.css). Servir la carpeta de la web en el 8984 y abrir
+     http://localhost:8984/scripts/lugar-prueba.html  (añadir ?fps, ?hora=09:20, ?fecha=2026-06-21, ?sin-webgl, ?ligera).
+     Portiella.ahora(): si Web aún no tiene js/ahora.js, una copia mínima aquí con el mismo contrato
+     (?fecha=AAAA-MM-DD y ?hora=HH:MM, hora de Madrid). -->
+<style>
+  :root { --fondo: #F4F1EA; --texto: #221A16; --texto-suave: #5C524B; --linea: #D9D1C4; --marca: #A33A36;
+          --letra-titular: Georgia, "Times New Roman", serif; --letra-texto: system-ui, sans-serif; --letra-cifras: system-ui, sans-serif;
+          --gutter: clamp(16px, 3.2vw, 40px); --ancho: 1360px; --cabecera: 0px; }
+  #lugar { --fondo: #15120F; --superficie: #211C18; --texto: #F2ECE3; --texto-suave: #B7AC9F; --linea: #3A322B; --marca: #D9655E; --acento: #C9A56B; --foco: #F2C6A0;
+           color-scheme: dark; background: var(--fondo); color: var(--texto); padding-top: 72px; }
+  html, body { overflow-x: clip; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font-family: var(--letra-texto); line-height: 1.6; }
+  .relleno { height: 110vh; display: grid; place-items: center; color: var(--texto-suave); }
+  #lugar > h2, #lugar > p { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter); font-family: var(--letra-titular); }
+  #lugar > p { margin-bottom: 28px; font-family: var(--letra-texto); color: var(--texto-suave); }
+</style>
+<link rel="stylesheet" href="../css/lugar.css">
+<script>
+  // copia mínima de Portiella.ahora() (la de verdad es js/ahora.js, de Web): ?fecha= y ?hora= en hora de Madrid
+  (function () {
+    var A = (window.Portiella = window.Portiella || {});
+    if (A.ahora) return;
+    var q = new URLSearchParams(location.search), f = q.get('fecha'), h = q.get('hora');
+    A.deprueba = !!(f || h);
+    A.ahora = function () {
+      var hoy = new Date();
+      if (!f && !h) return hoy;
+      var dia = f && /^\d{4}-\d{2}-\d{2}$/.test(f) ? f.split('-').map(Number) : new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid' }).format(hoy).split('-').map(Number);
+      var hm = h && /^\d{1,2}:\d{2}$/.test(h) ? h.split(':').map(Number) : [12, 0];
+      var t = Date.UTC(dia[0], dia[1] - 1, dia[2], hm[0], hm[1]);
+      for (var k = 0; k < 2; k++) {                 // la diferencia con Madrid de ese instante (1 o 2 horas)
+        var p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(new Date(t));
+        var g = {}; p.forEach(function (x) { g[x.type] = +x.value; });
+        t -= Date.UTC(g.year, g.month - 1, g.day, g.hour, g.minute) - Date.UTC(dia[0], dia[1] - 1, dia[2], hm[0], hm[1]);
+      }
+      return new Date(t);
+    };
+  })();
+</script>
+<script src="../js/lugar.js" defer></script>
+</head>
+<body>
+  <div class="relleno">(arriba: los apartamentos)</div>
+  <section id="lugar">
+    <h2>Hasta Brañagallones</h2>
+    <p>Texto de entrada de la sección (lo escribe Web).</p>
+    <div data-modulo="lugar"><div class="respaldo"><p>Respaldo de Web (sin JS): el camino de la casa a la vega.</p></div></div>
+  </section>
+  <div class="relleno" id="despues">(abajo: rutas desde la portiella)</div>
+  <script>
+    addEventListener('DOMContentLoaded', function () {
+      var el = document.querySelector('[data-modulo="lugar"]');
+      var movimiento = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.__lugar = window.Portiella.lugar.montar(el, { movimiento: movimiento, densidad: 'cargada' });
+    });
+  </script>
+</body>
+</html>

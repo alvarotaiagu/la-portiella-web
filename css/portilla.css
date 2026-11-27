@@ -1,0 +1,123 @@
+/* ============================================================================================================
+   La portiella: la escena (dos postes de piedra seca, el hueco con la casa, la losa con la sombra) y la portilla en 3D.
+   Medidas en cqw de .escena (100cqw = la escena entera = 1220 unidades de scripts/portilla.mjs):
+     poste 9cqw · hueco (= ancho de la portilla) 82cqw · alto de la portilla 52.48cqw (640 u) · grosor 2.13cqw (26 u).
+   La bisagra es el borde derecho de la portilla; rotateY(+) la abre HACIA QUIEN MIRA.
+   Estado por defecto (sin JS, movimiento reducido, si el módulo falla): ABIERTA, con su luz y su sombra calculadas en
+   construir.mjs. html.mov (JS y movimiento) la cierra desde el primer fotograma; js/portada.js la mueve.
+   ============================================================================================================ */
+.escena {
+  --hh: 61.5cqw;          /* alto del hueco */
+  --banda: 13cqw;         /* la losa del suelo, delante */
+  --ang: 104deg;          /* abierta */
+  --t: 2.13cqw;           /* grosor de los palos */
+  --tt: 1.8cqw;           /* grosor de travesaños y riostra */
+  --tranca: 1;            /* 0 = puesta (en el agujero del poste), 1 = quitada */
+  container-type: inline-size;
+  position: relative;
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.escena__in { position: relative; height: calc(var(--hh) + var(--banda)); margin-top: 3.2cqw; }
+html.mov .escena:not(.escena--quieta) { --ang: 0deg; --tranca: 0; }
+.giro { --o-frente: var(--la-frente); --o-detras: var(--la-detras); --o-izq: var(--la-izq); --o-der: var(--la-der); }
+html.mov .escena:not(.escena--quieta) .giro { --o-frente: var(--lc-frente); --o-detras: var(--lc-detras); --o-izq: var(--lc-izq); --o-der: var(--lc-der); }
+html.mov .escena:not(.escena--quieta) .sombra__abierta { display: none; }
+.sombra__viva { display: none; }
+html.mov .escena:not(.escena--quieta) .sombra__viva { display: inline; }
+html.sin-portada .escena { --ang: 104deg !important; --tranca: 1 !important; }
+html.sin-portada .escena .sombra__viva { display: none !important; }
+html.sin-portada .escena .sombra__abierta { display: inline !important; }
+
+/* el hueco y la foto (detrás de todo) */
+.hueco {
+  position: absolute; left: 9cqw; width: 82cqw; top: 0; height: var(--hh);
+  overflow: hidden; background: #6E7C6A;
+}
+.hueco picture { display: contents; }
+.hueco__foto { width: 100%; height: 100%; object-fit: cover; object-position: 46% 62%; display: block; max-width: none; pointer-events: none; -webkit-user-drag: none; }
+/* nada de la escena se arrastra como imagen (el arrastre nativo cancelaba el gesto con el dedo) */
+.escena svg, .escena img { -webkit-user-drag: none; }
+.hueco__foto[hidden] { display: none; }
+.hueco--monte { background: linear-gradient(180deg, #2A3B2F 0%, #1D2A21 58%, #152019 100%); }
+.hueco--monte::before { content: ""; position: absolute; inset: 22% 0 0; background: #233428; clip-path: polygon(0 40%, 14% 22%, 30% 34%, 46% 8%, 62% 30%, 78% 14%, 100% 36%, 100% 100%, 0 100%); }
+
+/* la losa del suelo */
+.suelo { position: absolute; left: 0; width: 100cqw; top: var(--hh); height: var(--banda); }
+.suelo svg { width: 100%; height: 100%; display: block; }
+
+/* los postes: piedra seca, recortada desde abajo (las piedras no se estiran) */
+.poste { position: absolute; top: -3.2cqw; height: calc(var(--hh) + 3.2cqw + .6cqw); width: 9cqw; z-index: 2; }
+.poste svg { width: 100%; height: 100%; display: block; }
+.poste--izq { left: 0; }
+.poste--der { left: 91cqw; }
+.poste__hoyo { position: absolute; right: 0; width: 2.2cqw; top: calc(3.2cqw + var(--hh) - 52.48cqw + 52.48cqw * 296 / 640 - .3cqw); height: calc(52.48cqw * 34 / 640 + .6cqw); background: #1A1B18; box-shadow: inset 2px 2px 0 rgba(0, 0, 0, .5); }
+.gozne { position: absolute; left: -.5cqw; width: 1.3cqw; background: linear-gradient(90deg, #4A4541, #2A2724 60%, #1E1C1A); border-radius: 1px; height: 6.2cqw; }
+.gozne--1 { top: calc(3.2cqw + var(--hh) - 52.48cqw + 52.48cqw * 128 / 640); }
+.gozne--2 { top: calc(3.2cqw + var(--hh) - 52.48cqw + 52.48cqw * 448 / 640); }
+
+/* la perspectiva: misma caja y mismo punto de vista para la portilla y para su sombra */
+.giro, .sombra {
+  position: absolute; left: 0; top: 0; width: 100cqw; height: calc(var(--hh) + var(--banda));
+  perspective: 180cqw; perspective-origin: 50% calc(var(--hh) * .55);
+}
+.sombra { overflow: hidden; z-index: 1; pointer-events: none; }
+.giro { z-index: 3; pointer-events: none; }
+.suelo-plano { position: absolute; left: 0; top: var(--hh); width: 100cqw; height: 73.77cqw; transform-origin: 50% 0; transform: rotateX(90deg); }
+.suelo-plano svg { width: 100%; height: 100%; display: block; fill: #1E1F1A; opacity: .34; }
+
+/* la portilla */
+.portilla {
+  position: absolute; left: 9cqw; width: 82cqw; height: 52.48cqw; top: calc(var(--hh) - 52.48cqw);
+  transform-style: preserve-3d; transform-origin: 100% 50%;
+  transform: rotateY(var(--ang));
+  pointer-events: auto; cursor: grab;
+}
+.escena.es-arrastrando .portilla { cursor: grabbing; }
+.palo, .tabla, .riostra, .tranca { position: absolute; transform-style: preserve-3d; }
+.cara { position: absolute; display: block; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.cara svg { width: 100%; height: 100%; display: block; }
+.cara::after { content: ""; position: absolute; inset: 0; background: #11120F; opacity: var(--o-frente, .3); pointer-events: none; }
+/* las cuatro caras de cada palo (caja de --t de grueso: de z = 0 a z = --t) */
+.c-frente { inset: 0; transform: translateZ(var(--t)); }
+.c-detras { inset: 0; transform: rotateY(180deg); }
+.c-detras::after { opacity: var(--o-detras, .3); }
+.c-izq { left: 0; top: 3%; width: var(--t); height: 97%; transform-origin: 0 50%; transform: rotateY(-90deg); }
+.c-izq::after { opacity: var(--o-izq, .4); }
+.c-der { right: 0; top: 3%; width: var(--t); height: 97%; transform-origin: 100% 50%; transform: rotateY(90deg); }
+.c-der::after { opacity: var(--o-der, .45); }
+/* travesaños: delante de los palos, de --t a --t + --tt */
+.tabla { left: 0; width: 100%; }
+.t-frente { inset: 0; transform: translateZ(calc(var(--t) + var(--tt))); }
+.t-arriba { left: 0; top: 0; width: 100%; height: var(--tt); transform-origin: 50% 0; transform: translateZ(var(--t)) rotateX(90deg); background: #8D7C66; }
+.t-abajo { left: 0; bottom: 0; width: 100%; height: var(--tt); transform-origin: 50% 100%; transform: translateZ(var(--t)) rotateX(-90deg); background: #4E4135; }
+.t-arriba::after, .t-abajo::after { opacity: calc(var(--o-frente, .3) * .7); }
+.fleje { position: absolute; right: -1.2%; top: 24%; width: 33%; height: 52%; transform: translateZ(calc(var(--t) + var(--tt) + .15cqw)); }
+.fleje svg { width: 100%; height: 100%; display: block; }
+.riostra { transform: rotate(var(--rot)); }
+.riostra .t-frente { transform: translateZ(calc(var(--t) + var(--tt) * .5)); }
+/* la tranca: corre a lo largo de la portilla; puesta, entra en el agujero del poste de la izquierda */
+.tranca { transform: translateX(calc(var(--tranca) * 30.5%)); transition: transform .26s cubic-bezier(.3, 1.35, .5, 1); }
+.tranca .t-frente { transform: translateZ(calc(var(--t) + var(--tt) + .4cqw)); }
+.grapa { position: absolute; left: 50%; top: -22%; width: 9%; height: 144%; border: .5cqw solid #2B2825; border-radius: 1px; transform: translateZ(calc(var(--t) + var(--tt) + .7cqw)); }
+html.mov .escena.es-viva .tranca { transition-duration: .2s; }
+
+/* el pie de la escena (la foto de invierno) */
+.escena__invierno { margin: .6rem 0 0 9cqw; font-size: .875rem; color: var(--texto-suave); }
+
+@media (max-width: 760px) {
+  .escena { --hh: 96cqw; --banda: 14cqw; }
+  .hueco__foto { object-position: 42% 70%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tranca { transition: none; }
+}
+
+/* el pie: la misma portilla, CERRADA y con la tranca puesta (sin JS, quieta y con movimiento) */
+.escena--pie { --ang: 0deg; --tranca: 0; --hh: 57cqw; --banda: 11cqw; }
+.escena--pie .giro { --o-frente: var(--lc-frente); --o-detras: var(--lc-detras); --o-izq: var(--lc-izq); --o-der: var(--lc-der); }
+.escena--pie .sombra__viva { display: inline; }
+.escena--pie .sombra__abierta { display: none; }
+.escena--pie .portilla { cursor: default; }
+@media (max-width: 760px) { .escena--pie { --hh: 60cqw; } }
